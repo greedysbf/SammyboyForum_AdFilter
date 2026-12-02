@@ -1,7 +1,7 @@
 [Adblock Plus 2.0]
 ! Title: SBF Advertiser Spam Blocker
 ! Expires: 23 hours (update frequency)
-! Last modified: 28 Nov 2026 06:05:46 +0800
+! Last modified: 02 Dec 2026 06:05:46 +0800
 
 !------------------------------Site Banners---------------------------
 ||sammyboyforum.com/bannergraphics/
@@ -102,7 +102,7 @@
 
 ##:is(tr:has(> td#td_threadtitle_1099943), :has(> a[href*="showthread.php"][href$="t=1099943"]), :has(> a[href*="showthread.php"][href$="t=1099943"]) + div.windowbg)
 
-##:is(tr:has(> td#td_threadtitle_1102813), :has(> a[href*="showthread.php"][href$="t=1102813"]), :has(> a[href*="showthread.php"][href$="t=1102813"]) + div.windowbg)
+##:is(tr:has(> td#td_threadtitle_1101074), :has(> a[href*="showthread.php"][href$="t=1101074"]), :has(> a[href*="showthread.php"][href$="t=1101074"]) + div.windowbg)
 
 ##:is(tr:has(> td#td_threadtitle_1108431), :has(> a[href*="showthread.php"][href$="t=1108431"]), :has(> a[href*="showthread.php"][href$="t=1108431"]) + div.windowbg)
 
@@ -113,6 +113,10 @@
 ##:is(tr:has(> td#td_threadtitle_1118108), :has(> a[href*="showthread.php"][href$="t=1118108"]), :has(> a[href*="showthread.php"][href$="t=1118108"]) + div.windowbg)
 
 ##:is(tr:has(> td#td_threadtitle_1120696), :has(> a[href*="showthread.php"][href$="t=1120696"]), :has(> a[href*="showthread.php"][href$="t=1120696"]) + div.windowbg)
+
+##:is(tr:has(> td#td_threadtitle_1122288), :has(> a[href*="showthread.php"][href$="t=1122288"]), :has(> a[href*="showthread.php"][href$="t=1122288"]) + div.windowbg)
+
+##:is(tr:has(> td#td_threadtitle_1122414), :has(> a[href*="showthread.php"][href$="t=1122414"]), :has(> a[href*="showthread.php"][href$="t=1122414"]) + div.windowbg)
 
 ##:is(tr:has(> td#td_threadtitle_1123744), :has(> a[href*="showthread.php"][href$="t=1123744"]), :has(> a[href*="showthread.php"][href$="t=1123744"]) + div.windowbg)
 
@@ -125,8 +129,6 @@
 ##:is(tr:has(> td#td_threadtitle_1129891), :has(> a[href*="showthread.php"][href$="t=1129891"]), :has(> a[href*="showthread.php"][href$="t=1129891"]) + div.windowbg)
 
 ##:is(tr:has(> td#td_threadtitle_1129910), :has(> a[href*="showthread.php"][href$="t=1129910"]), :has(> a[href*="showthread.php"][href$="t=1129910"]) + div.windowbg)
-
-##:is(tr:has(> td#td_threadtitle_1131115), :has(> a[href*="showthread.php"][href$="t=1131115"]), :has(> a[href*="showthread.php"][href$="t=1131115"]) + div.windowbg)
 
 ##:is(tr:has(> td#td_threadtitle_1134482), :has(> a[href*="showthread.php"][href$="t=1134482"]), :has(> a[href*="showthread.php"][href$="t=1134482"]) + div.windowbg)
 
@@ -166,8 +168,6 @@
 
 ##:is(tr:has(> td#td_threadtitle_1146998), :has(> a[href*="showthread.php"][href$="t=1146998"]), :has(> a[href*="showthread.php"][href$="t=1146998"]) + div.windowbg)
 
-##:is(tr:has(> td#td_threadtitle_1147781), :has(> a[href*="showthread.php"][href$="t=1147781"]), :has(> a[href*="showthread.php"][href$="t=1147781"]) + div.windowbg)
-
 ##:is(tr:has(> td#td_threadtitle_1147842), :has(> a[href*="showthread.php"][href$="t=1147842"]), :has(> a[href*="showthread.php"][href$="t=1147842"]) + div.windowbg)
 
 ##:is(tr:has(> td#td_threadtitle_1148531), :has(> a[href*="showthread.php"][href$="t=1148531"]), :has(> a[href*="showthread.php"][href$="t=1148531"]) + div.windowbg)
@@ -176,10 +176,6 @@
 
 ##:is(tr:has(> td#td_threadtitle_1149206), :has(> a[href*="showthread.php"][href$="t=1149206"]), :has(> a[href*="showthread.php"][href$="t=1149206"]) + div.windowbg)
 
-##:is(tr:has(> td#td_threadtitle_1149320), :has(> a[href*="showthread.php"][href$="t=1149320"]), :has(> a[href*="showthread.php"][href$="t=1149320"]) + div.windowbg)
-
-##:is(tr:has(> td#td_threadtitle_1149404), :has(> a[href*="showthread.php"][href$="t=1149404"]), :has(> a[href*="showthread.php"][href$="t=1149404"]) + div.windowbg)
-
 ##:is(tr:has(> td#td_threadtitle_1149407), :has(> a[href*="showthread.php"][href$="t=1149407"]), :has(> a[href*="showthread.php"][href$="t=1149407"]) + div.windowbg)
 
 ##:is(tr:has(> td#td_threadtitle_1149466), :has(> a[href*="showthread.php"][href$="t=1149466"]), :has(> a[href*="showthread.php"][href$="t=1149466"]) + div.windowbg)
@@ -187,8 +183,6 @@
 ##:is(tr:has(> td#td_threadtitle_1149698), :has(> a[href*="showthread.php"][href$="t=1149698"]), :has(> a[href*="showthread.php"][href$="t=1149698"]) + div.windowbg)
 
 ##:is(tr:has(> td#td_threadtitle_1150474), :has(> a[href*="showthread.php"][href$="t=1150474"]), :has(> a[href*="showthread.php"][href$="t=1150474"]) + div.windowbg)
-
-##:is(tr:has(> td#td_threadtitle_1151019), :has(> a[href*="showthread.php"][href$="t=1151019"]), :has(> a[href*="showthread.php"][href$="t=1151019"]) + div.windowbg)
 
 ##:is(tr:has(> td#td_threadtitle_1151066), :has(> a[href*="showthread.php"][href$="t=1151066"]), :has(> a[href*="showthread.php"][href$="t=1151066"]) + div.windowbg)
 
@@ -244,11 +238,17 @@
 
 ##:is(tr:has(> td#td_threadtitle_1158046), :has(> a[href*="showthread.php"][href$="t=1158046"]), :has(> a[href*="showthread.php"][href$="t=1158046"]) + div.windowbg)
 
-##:is(tr:has(> td#td_threadtitle_1158079), :has(> a[href*="showthread.php"][href$="t=1158079"]), :has(> a[href*="showthread.php"][href$="t=1158079"]) + div.windowbg)
-
 ##:is(tr:has(> td#td_threadtitle_1158222), :has(> a[href*="showthread.php"][href$="t=1158222"]), :has(> a[href*="showthread.php"][href$="t=1158222"]) + div.windowbg)
 
 ##:is(tr:has(> td#td_threadtitle_1158224), :has(> a[href*="showthread.php"][href$="t=1158224"]), :has(> a[href*="showthread.php"][href$="t=1158224"]) + div.windowbg)
+
+##:is(tr:has(> td#td_threadtitle_1158724), :has(> a[href*="showthread.php"][href$="t=1158724"]), :has(> a[href*="showthread.php"][href$="t=1158724"]) + div.windowbg)
+
+##:is(tr:has(> td#td_threadtitle_1159248), :has(> a[href*="showthread.php"][href$="t=1159248"]), :has(> a[href*="showthread.php"][href$="t=1159248"]) + div.windowbg)
+
+##:is(tr:has(> td#td_threadtitle_1159437), :has(> a[href*="showthread.php"][href$="t=1159437"]), :has(> a[href*="showthread.php"][href$="t=1159437"]) + div.windowbg)
+
+##:is(tr:has(> td#td_threadtitle_1159708), :has(> a[href*="showthread.php"][href$="t=1159708"]), :has(> a[href*="showthread.php"][href$="t=1159708"]) + div.windowbg)
 
 ##:is(tr:has(> td#td_threadtitle_724056), :has(> a[href*="showthread.php"][href$="t=724056"]), :has(> a[href*="showthread.php"][href$="t=724056"]) + div.windowbg)
 
@@ -306,8 +306,8 @@
 
 ##:is(tr:has(> td#td_threadtitle_1155618), :has(> a[href*="showthread.php"][href$="t=1155618"]), :has(> a[href*="showthread.php"][href$="t=1155618"]) + div.windowbg)
 
-##:is(tr:has(> td#td_threadtitle_1157063), :has(> a[href*="showthread.php"][href$="t=1157063"]), :has(> a[href*="showthread.php"][href$="t=1157063"]) + div.windowbg)
-
 ##:is(tr:has(> td#td_threadtitle_1157679), :has(> a[href*="showthread.php"][href$="t=1157679"]), :has(> a[href*="showthread.php"][href$="t=1157679"]) + div.windowbg)
 
-##:is(tr:has(> td#td_threadtitle_1157871), :has(> a[href*="showthread.php"][href$="t=1157871"]), :has(> a[href*="showthread.php"][href$="t=1157871"]) + div.windowbg)
+##:is(tr:has(> td#td_threadtitle_1159252), :has(> a[href*="showthread.php"][href$="t=1159252"]), :has(> a[href*="showthread.php"][href$="t=1159252"]) + div.windowbg)
+
+##:is(tr:has(> td#td_threadtitle_1159407), :has(> a[href*="showthread.php"][href$="t=1159407"]), :has(> a[href*="showthread.php"][href$="t=1159407"]) + div.windowbg)
