@@ -1,7 +1,7 @@
 [Adblock Plus 2.0]
 ! Title: SBF Advertiser Spam Blocker
 ! Expires: 23 hours (update frequency)
-! Last modified: 10 Dec 2026 06:05:47 +0800
+! Last modified: 11 Dec 2026 06:05:47 +0800
 
 !------------------------------Site Banners---------------------------
 ||sammyboyforum.com/bannergraphics/
@@ -258,6 +258,8 @@
 
 ##:is(tr:has(> td#td_threadtitle_1161900), :has(> a[href*="showthread.php"][href$="t=1161900"]), :has(> a[href*="showthread.php"][href$="t=1161900"]) + div.windowbg)
 
+##:is(tr:has(> td#td_threadtitle_1162191), :has(> a[href*="showthread.php"][href$="t=1162191"]), :has(> a[href*="showthread.php"][href$="t=1162191"]) + div.windowbg)
+
 ##:is(tr:has(> td#td_threadtitle_724056), :has(> a[href*="showthread.php"][href$="t=724056"]), :has(> a[href*="showthread.php"][href$="t=724056"]) + div.windowbg)
 
 ##:is(tr:has(> td#td_threadtitle_894231), :has(> a[href*="showthread.php"][href$="t=894231"]), :has(> a[href*="showthread.php"][href$="t=894231"]) + div.windowbg)
@@ -272,11 +274,11 @@
 
 ##:is(tr:has(> td#td_threadtitle_1089621), :has(> a[href*="showthread.php"][href$="t=1089621"]), :has(> a[href*="showthread.php"][href$="t=1089621"]) + div.windowbg)
 
+##:is(tr:has(> td#td_threadtitle_1109433), :has(> a[href*="showthread.php"][href$="t=1109433"]), :has(> a[href*="showthread.php"][href$="t=1109433"]) + div.windowbg)
+
 ##:is(tr:has(> td#td_threadtitle_1111729), :has(> a[href*="showthread.php"][href$="t=1111729"]), :has(> a[href*="showthread.php"][href$="t=1111729"]) + div.windowbg)
 
 ##:is(tr:has(> td#td_threadtitle_1112586), :has(> a[href*="showthread.php"][href$="t=1112586"]), :has(> a[href*="showthread.php"][href$="t=1112586"]) + div.windowbg)
-
-##:is(tr:has(> td#td_threadtitle_1115653), :has(> a[href*="showthread.php"][href$="t=1115653"]), :has(> a[href*="showthread.php"][href$="t=1115653"]) + div.windowbg)
 
 ##:is(tr:has(> td#td_threadtitle_1119710), :has(> a[href*="showthread.php"][href$="t=1119710"]), :has(> a[href*="showthread.php"][href$="t=1119710"]) + div.windowbg)
 
